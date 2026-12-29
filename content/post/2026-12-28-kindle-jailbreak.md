@@ -6,7 +6,7 @@ description: "一台吃灰的 Kindle Paperwhite 2。先越狱，把锁屏换成�
 excerpt: "锁屏永远是那几张特价图书广告，系统老得动不了。与其继续吃灰，不如花点时间把它彻底改造一遍。"
 author: "Huabing（Robin）Zhao"
 date: 2026-12-28
-image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/1280px-Tsunami_by_hokusai_19th_century.jpg"
+image: "https://images.pexels.com/photos/4042123/pexels-photo-4042123.jpeg"
 tags: [Kindle, Jailbreak, KOReader, E-ink, Dashboard, Claude Code, DIY]
 categories: [Tech, Life]
 showtoc: yes
@@ -117,4 +117,4 @@ USB 线用不上了。前一天越狱全靠这根线，可想远程推图片，U
 
 ---
 
-*本文记录的是我对自己的设备做的改造，仅供参考。越狱有变砖和失保的风险，要动手请自己掂量。文中用到的锁屏图片都来自 Wikimedia Commons 上的公共版权作品，仪表盘截图里的数据是编的。*
+*本文记录的是我对自己的设备做的改造，仅供参考。越狱有变砖和失保的风险，要动手请自己掂量。文中用到的锁屏图片都来自 Wikimedia Commons 上的公共版权作品，仪表盘截图里的数据是编的。头图来自 Pexels，摄影 Hosana Cruz。*
